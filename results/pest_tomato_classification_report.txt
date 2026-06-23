@@ -1,0 +1,13 @@
+Classification Report — pest_tomato model
+Split: test
+============================================================
+
+              precision    recall  f1-score   support
+
+     Healthy     0.3333    1.0000    0.5000         2
+      Thrips     0.0000    0.0000    0.0000         1
+    Whitefly     1.0000    0.2500    0.4000         4
+
+    accuracy                         0.4286         7
+   macro avg     0.4444    0.4167    0.3000         7
+weighted avg     0.6667    0.4286    0.3714         7

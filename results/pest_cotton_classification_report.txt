@@ -1,0 +1,13 @@
+Classification Report — pest_cotton model
+Split: test
+============================================================
+
+              precision    recall  f1-score   support
+
+      Aphids     0.4000    0.8000    0.5333         5
+     Healthy     0.5000    0.2500    0.3333         4
+     Jassids     0.0000    0.0000    0.0000         3
+
+    accuracy                         0.4167        12
+   macro avg     0.3000    0.3500    0.2889        12
+weighted avg     0.3333    0.4167    0.3333        12

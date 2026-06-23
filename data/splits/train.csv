@@ -1,0 +1,132 @@
+filepath,crop,condition,full_label,label_idx,crop_label,pest_label
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\Healthy\Image (21).jpg,Rice,Healthy,Rice_Healthy,6,2,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\Healthy\Image (19).jpg,Rice,Healthy,Rice_Healthy,6,2,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456980521.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406393025.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Jassids\image_1777456993212.jpg,Cotton,Jassids,Cotton_Jassids,2,0,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406450583.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Whitefly\image_1777457172077.jpg,Tomato,Whitefly,Tomato_Whitefly,5,1,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456978956.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Whitefly\image_1777457175378.jpg,Tomato,Whitefly,Tomato_Whitefly,5,1,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456989010.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456984200.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456984005.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Healthy\image_1777457196237.jpg,Tomato,Healthy,Tomato_Healthy,3,1,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456985144.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456986489.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Jassids\image_1777456986489.jpg,Cotton,Jassids,Cotton_Jassids,2,0,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Jassids\image_1777456988149.jpg,Cotton,Jassids,Cotton_Jassids,2,0,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406436691.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Healthy\image_1777457005596.jpg,Cotton,Healthy,Cotton_Healthy,1,0,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456990267.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Jassids\image_1777456990009.jpg,Cotton,Jassids,Cotton_Jassids,2,0,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Whitefly\image_1777457172307.jpg,Tomato,Whitefly,Tomato_Whitefly,5,1,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\YellowStemBorer\image_1747409393828.jpg,Rice,YellowStemBorer,Rice_YellowStemBorer,7,2,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Jassids\image_1777456993260.jpg,Cotton,Jassids,Cotton_Jassids,2,0,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\YellowStemBorer\image_1747409463326.jpg,Rice,YellowStemBorer,Rice_YellowStemBorer,7,2,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Jassids\image_1777456993086.jpg,Cotton,Jassids,Cotton_Jassids,2,0,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Jassids\image_1777456986458.jpg,Cotton,Jassids,Cotton_Jassids,2,0,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456983783.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\Healthy\Image (7).jpg,Rice,Healthy,Rice_Healthy,6,2,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Thrips\image_1777457177260.jpg,Tomato,Thrips,Tomato_Thrips,4,1,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406386366.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406344238.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\Healthy\Image (22).jpg,Rice,Healthy,Rice_Healthy,6,2,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Thrips\image_1777457175938.jpg,Tomato,Thrips,Tomato_Thrips,4,1,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Healthy\image_1777457186969.jpg,Tomato,Healthy,Tomato_Healthy,3,1,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\YellowStemBorer\image_1747409395428.jpg,Rice,YellowStemBorer,Rice_YellowStemBorer,7,2,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Healthy\image_1777457004706.jpg,Cotton,Healthy,Cotton_Healthy,1,0,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406445001.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Healthy\image_1777456996707.jpg,Cotton,Healthy,Cotton_Healthy,1,0,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777457004436.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Healthy\image_1777457004974.jpg,Cotton,Healthy,Cotton_Healthy,1,0,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406440365.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Thrips\image_1777457177367.jpg,Tomato,Thrips,Tomato_Thrips,4,1,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Whitefly\image_1777457175830.jpg,Tomato,Whitefly,Tomato_Whitefly,5,1,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Jassids\image_1777456992960.jpg,Cotton,Jassids,Cotton_Jassids,2,0,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456979470.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\Healthy\Image (2).jpg,Rice,Healthy,Rice_Healthy,6,2,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Jassids\image_1777456991265.jpg,Cotton,Jassids,Cotton_Jassids,2,0,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Healthy\image_1777456996818.jpg,Cotton,Healthy,Cotton_Healthy,1,0,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Jassids\image_1777456992422.jpg,Cotton,Jassids,Cotton_Jassids,2,0,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456985335.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Whitefly\image_1777457170882.jpg,Tomato,Whitefly,Tomato_Whitefly,5,1,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Healthy\image_1777457188694.jpg,Tomato,Healthy,Tomato_Healthy,3,1,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Healthy\image_1777457194727.jpg,Tomato,Healthy,Tomato_Healthy,3,1,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Healthy\image_1777457188380.jpg,Tomato,Healthy,Tomato_Healthy,3,1,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Healthy\image_1777457004452.jpg,Cotton,Healthy,Cotton_Healthy,1,0,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Whitefly\image_1777457174372.jpg,Tomato,Whitefly,Tomato_Whitefly,5,1,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Healthy\image_1777457008565.jpg,Cotton,Healthy,Cotton_Healthy,1,0,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Thrips\image_1777457177627.jpg,Tomato,Thrips,Tomato_Thrips,4,1,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456979521.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\YellowStemBorer\image_1747409386329.jpg,Rice,YellowStemBorer,Rice_YellowStemBorer,7,2,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Healthy\image_1777456998036.jpg,Cotton,Healthy,Cotton_Healthy,1,0,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Thrips\image_1777457176893.jpg,Tomato,Thrips,Tomato_Thrips,4,1,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456983799.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Whitefly\image_1777457172110.jpg,Tomato,Whitefly,Tomato_Whitefly,5,1,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456989394.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456979625.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\Healthy\Image (8).jpg,Rice,Healthy,Rice_Healthy,6,2,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Healthy\image_1777457006318.jpg,Cotton,Healthy,Cotton_Healthy,1,0,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456979327.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Whitefly\image_1777457171610.jpg,Tomato,Whitefly,Tomato_Whitefly,5,1,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Healthy\image_1777457190119.jpg,Tomato,Healthy,Tomato_Healthy,3,1,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Thrips\image_1777457177677.jpg,Tomato,Thrips,Tomato_Thrips,4,1,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Whitefly\image_1777457170768.jpg,Tomato,Whitefly,Tomato_Whitefly,5,1,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\YellowStemBorer\image_1747409399742.jpg,Rice,YellowStemBorer,Rice_YellowStemBorer,7,2,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\Healthy\Image (14).jpg,Rice,Healthy,Rice_Healthy,6,2,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\Healthy\Image (10).jpg,Rice,Healthy,Rice_Healthy,6,2,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Jassids\image_1777456986095.jpg,Cotton,Jassids,Cotton_Jassids,2,0,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Whitefly\image_1777457174010.jpg,Tomato,Whitefly,Tomato_Whitefly,5,1,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777457000089.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406455854.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Healthy\image_1777457185171.jpg,Tomato,Healthy,Tomato_Healthy,3,1,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406384292.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406340964.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\Healthy\Image (6).jpg,Rice,Healthy,Rice_Healthy,6,2,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Whitefly\image_1777457172791.jpg,Tomato,Whitefly,Tomato_Whitefly,5,1,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Healthy\image_1777457188027.jpg,Tomato,Healthy,Tomato_Healthy,3,1,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406395485.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456984750.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Healthy\image_1777456997561.jpg,Cotton,Healthy,Cotton_Healthy,1,0,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456984990.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\Healthy\Image (15).jpg,Rice,Healthy,Rice_Healthy,6,2,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Healthy\image_1777457172561.jpg,Tomato,Healthy,Tomato_Healthy,3,1,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\YellowStemBorer\image_1747409397969.jpg,Rice,YellowStemBorer,Rice_YellowStemBorer,7,2,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Jassids\image_1777456985608.jpg,Cotton,Jassids,Cotton_Jassids,2,0,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\Healthy\Image (4).jpg,Rice,Healthy,Rice_Healthy,6,2,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\Healthy\Image (5).jpg,Rice,Healthy,Rice_Healthy,6,2,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Healthy\image_1777456997434.jpg,Cotton,Healthy,Cotton_Healthy,1,0,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Healthy\image_1777457192677.jpg,Tomato,Healthy,Tomato_Healthy,3,1,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Whitefly\image_1777457175599.jpg,Tomato,Whitefly,Tomato_Whitefly,5,1,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Healthy\image_1777457008058.jpg,Cotton,Healthy,Cotton_Healthy,1,0,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406391476.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Jassids\image_1777456986253.jpg,Cotton,Jassids,Cotton_Jassids,2,0,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406427001.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Healthy\image_1777456998973.jpg,Cotton,Healthy,Cotton_Healthy,1,0,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406389610.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456984088.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406329009.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Thrips\image_1777457177689.jpg,Tomato,Thrips,Tomato_Thrips,4,1,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Thrips\image_1777457177029.jpg,Tomato,Thrips,Tomato_Thrips,4,1,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406330720.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777456990032.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\YellowStemBorer\image_1747409390285.jpg,Rice,YellowStemBorer,Rice_YellowStemBorer,7,2,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Whitefly\image_1777457170943.jpg,Tomato,Whitefly,Tomato_Whitefly,5,1,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406438517.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Healthy\image_1777457005558.jpg,Cotton,Healthy,Cotton_Healthy,1,0,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Aphids\image_1777457021624.jpg,Cotton,Aphids,Cotton_Aphids,0,0,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\Healthy\Image (12).jpg,Rice,Healthy,Rice_Healthy,6,2,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406434760.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\YellowStemBorer\image_1747409408563.jpg,Rice,YellowStemBorer,Rice_YellowStemBorer,7,2,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\Healthy\Image (13).jpg,Rice,Healthy,Rice_Healthy,6,2,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\Healthy\Image (3).jpg,Rice,Healthy,Rice_Healthy,6,2,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406346606.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\BrownSpot\image_1747406332456.jpg,Rice,BrownSpot,Rice_BrownSpot,8,2,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Whitefly\image_1777457171127.jpg,Tomato,Whitefly,Tomato_Whitefly,5,1,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Healthy\image_1777457189364.jpg,Tomato,Healthy,Tomato_Healthy,3,1,0
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Healthy\image_1777457006794.jpg,Cotton,Healthy,Cotton_Healthy,1,0,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Tomato\Whitefly\image_1777457170856.jpg,Tomato,Whitefly,Tomato_Whitefly,5,1,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Jassids\image_1777456989010.jpg,Cotton,Jassids,Cotton_Jassids,2,0,2
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Rice\YellowStemBorer\image_1747409464321.jpg,Rice,YellowStemBorer,Rice_YellowStemBorer,7,2,1
+C:\Users\AtharvaPatil\OneDrive - Futran Solutions Private Limited\Desktop\DL_Assessment\data\cleaned\Cotton\Healthy\image_1777457008834.jpg,Cotton,Healthy,Cotton_Healthy,1,0,1

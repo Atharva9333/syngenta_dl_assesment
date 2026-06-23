@@ -1,0 +1,18 @@
+{
+  "crop": {
+    "best_val_acc": 0.6071428571428571,
+    "best_epoch": 10
+  },
+  "pest_cotton": {
+    "best_val_acc": 0.45454545454545453,
+    "best_epoch": 1
+  },
+  "pest_tomato": {
+    "best_val_acc": 0.375,
+    "best_epoch": 8
+  },
+  "pest_rice": {
+    "best_val_acc": 0.3333333333333333,
+    "best_epoch": 1
+  }
+}
